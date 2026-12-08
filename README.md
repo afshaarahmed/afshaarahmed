@@ -6,6 +6,17 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 
 ---
 
+### 📈 GitHub activity
+**1,200+ contributions in the last year**, most of them in private client and company repositories.
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=afshaarahmed&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=afshaarahmed&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+
+---
+
 ### 🤖 AI & LLM engineering
 - **AI assistant on AWS:** streaming LLM answers with **Amazon Bedrock** in a serverless stack (Lambda, DynamoDB, Cognito, CloudFront), with live speech-to-text through **Deepgram**
 - **Production AI chatbots:** LLM responses through **Amazon Bedrock** and the **OpenAI API**, with models hosted on **Amazon SageMaker**
