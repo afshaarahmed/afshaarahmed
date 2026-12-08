@@ -13,8 +13,6 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
   <img src="https://streak-stats.demolab.com?user=afshaarahmed&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=afshaarahmed&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
-
 ---
 
 ### 🤖 AI & LLM engineering
