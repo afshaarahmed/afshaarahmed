@@ -16,10 +16,12 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 ---
 
 ### 🤖 AI & LLM engineering
-- **AI assistant on AWS:** streaming LLM answers with **Amazon Bedrock** in a serverless stack (Lambda, DynamoDB, Cognito, CloudFront), with live speech-to-text through **Deepgram**
-- **Production AI chatbots:** LLM responses through **Amazon Bedrock** and the **OpenAI API**, with models hosted on **Amazon SageMaker**
-- Infrastructure for AI workloads: model endpoints, streaming APIs, secrets and IAM for model access, cost and usage monitoring
-- `Amazon Bedrock` `SageMaker` `OpenAI API` `LLM streaming` `AI chatbots` `Deepgram` `Generative AI`
+- **AI assistant on AWS:** live **Deepgram** speech-to-text and LLM answers streamed from **Amazon Bedrock**, fully serverless (Lambda, DynamoDB, Cognito, CloudFront)
+- **AI agents** on Bedrock with tool calling, and **RAG** pipelines with document embeddings in a vector database
+- **MLOps:** SageMaker model endpoints with auto scaling, deployment pipelines for new model versions, latency / error / cost monitoring
+- **LLMOps:** Bedrock Guardrails, prompt management, token and cost monitoring, LLM evaluation before releases
+- **Production AI chatbots** on Amazon Bedrock and the OpenAI API, with models hosted on SageMaker
+- `Amazon Bedrock` `SageMaker` `OpenAI API` `RAG` `Vector DB` `AI Agents` `MLOps` `LLMOps` `Deepgram`
 
 ### ☁️ Cloud & DevOps
 - Run **HIPAA-compliant microservices on ECS Fargate** for a healthcare application, with HL7 (Mirth Connect) integrations to labs, pharmacies and hospitals over Site-to-Site VPN
@@ -32,7 +34,7 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 | Area | Tools |
 |---|---|
 | Cloud | AWS · Azure · Oracle Cloud (OCI) |
-| AI / ML | Amazon Bedrock · SageMaker · OpenAI API · Deepgram |
+| AI / ML | Amazon Bedrock · SageMaker · OpenAI API · RAG · Vector DB · AI Agents · MLOps · LLMOps · Deepgram |
 | Containers | Docker · Kubernetes · EKS · AKS · ECS Fargate · Helm · NGINX Ingress · cert-manager |
 | Infrastructure as Code | Terraform · AWS CDK (TypeScript) · CloudFormation · Ansible |
 | CI/CD & GitOps | GitHub Actions · GitLab CI · Jenkins · Azure DevOps · ArgoCD |
