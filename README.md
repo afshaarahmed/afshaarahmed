@@ -16,6 +16,7 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 ---
 
 ### 🤖 AI & LLM engineering
+- **AI SaaS platform with six AI agents** (support, sales, purchasing, finance, operations, HR): AWS infrastructure on **41 ECS Fargate services** behind one ALB, with Redis, EFS, RDS and Aurora PostgreSQL
 - **AI assistant on AWS:** live **Deepgram** speech-to-text and LLM answers streamed from **Amazon Bedrock**, fully serverless (Lambda, DynamoDB, Cognito, CloudFront)
 - **AI agents** on Bedrock with tool calling, and **RAG** pipelines with document embeddings in a vector database
 - **MLOps:** SageMaker model endpoints with auto scaling, deployment pipelines for new model versions, latency / error / cost monitoring
@@ -24,9 +25,13 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 - `Amazon Bedrock` `SageMaker` `OpenAI API` `RAG` `Vector DB` `AI Agents` `MLOps` `LLMOps` `Deepgram`
 
 ### ☁️ Cloud & DevOps
-- Run **HIPAA-compliant microservices on ECS Fargate** for a healthcare application, with HL7 (Mirth Connect) integrations to labs, pharmacies and hospitals over Site-to-Site VPN
+- Run **HIPAA-compliant serverless infrastructure on ECS Fargate** for a healthcare application, with HL7 (Mirth Connect) integrations to labs, pharmacies and hospitals over Site-to-Site VPN
+- **DevSecOps pipelines** in Jenkins, GitHub Actions, Bitbucket and Azure DevOps with SonarQube, Snyk, Grype and Trivy gates; infrastructure in Terraform and AWS CDK (TypeScript)
+- Managed the **e-commerce ordering platform for four global quick-service restaurant brands** on AWS (EC2 Auto Scaling, one AWS account per brand), with dev and staging on on-prem VMware ESXi
 - Drove **PCI DSS** and **HIPAA** compliance and passed third-party audits; designed a **GDPR-compliant multi-account AWS organization**
-- Delivered microservices on **EKS and AKS** for a Saudi B2B marketplace
+- Delivered a Saudi B2B marketplace and its mobile apps on **EKS and AKS**; host a low-code application on AKS with Entra ID sign-in
+- Hosted **VoIP services** on AWS (SIP, RTP) with Twilio, Amazon Connect, Amazon Chime and WebRTC
+- Manage on-prem **VMware ESXi / vSphere** and Unix (AIX, Solaris) servers over FortiGate VPN
 - Replaced manual releases with **zero-downtime rolling deployments** (GitHub Actions, Azure DevOps, ArgoCD)
 - Multi-AZ high availability, disaster recovery with AWS Backup and tested restores, AWS cost reduction (rightsizing, Savings Plans)
 
@@ -34,23 +39,27 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 | Area | Tools |
 |---|---|
 | Cloud | AWS · Azure · Oracle Cloud (OCI) |
-| AI / ML | Amazon Bedrock · SageMaker · OpenAI API · RAG · Vector DB · AI Agents · MLOps · LLMOps · Deepgram |
-| Containers | Docker · Kubernetes · EKS · AKS · ECS Fargate · Helm · NGINX Ingress · cert-manager |
+| AI / ML | Amazon Bedrock · Bedrock Guardrails · SageMaker · OpenAI API · RAG · Vector DB · AI Agents · MLOps · LLMOps · Deepgram |
+| Compute & Serverless | EC2 · Lambda · Azure App Service · Azure Functions · Amplify |
+| Containers | Docker · Kubernetes · EKS · AKS · ECS Fargate · Helm · NGINX Ingress · cert-manager · HPA · ECR · ACR |
 | Infrastructure as Code | Terraform · AWS CDK (TypeScript) · CloudFormation · Ansible |
-| CI/CD & GitOps | GitHub Actions · GitLab CI · Jenkins · Azure DevOps · ArgoCD |
-| Security & DevSecOps | IAM · SCPs · WAF · GuardDuty · Security Hub · KMS · Secrets Manager · Vault · Trivy · SonarQube · Snyk |
-| Monitoring | CloudWatch · Azure Monitor · Prometheus · Grafana · ELK · Loki · Datadog · New Relic |
-| Data | PostgreSQL · MySQL · Aurora · DynamoDB · MongoDB Atlas · Redis · SQS · SNS · EventBridge |
-| Networking | VPC · ALB · Route 53 · Cloudflare · Site-to-Site / Client VPN · WireGuard |
-| Scripting | Bash · Python · PowerShell |
+| CI/CD & GitOps | GitHub Actions · Bitbucket Pipelines · Azure DevOps · Jenkins · GitLab CI · ArgoCD |
+| Security & DevSecOps | IAM · SCPs · WAF · GuardDuty · Security Hub · CloudTrail · Config · KMS · Secrets Manager · Key Vault · HashiCorp Vault · Trivy · Grype · SonarQube · Snyk · Nessus · Cognito · Entra ID |
+| Compliance | HIPAA · PCI DSS · GDPR |
+| Monitoring | CloudWatch · Azure Monitor · Prometheus · Grafana · ELK · Loki · Datadog · New Relic · Nagios |
+| Data | PostgreSQL · MySQL · Aurora · DynamoDB · MongoDB Atlas · RDS · Redis / ElastiCache · SQS · SNS · EventBridge |
+| Networking | VPC · NAT Gateway · ALB · NGINX · HAProxy · Route 53 · Azure Front Door · Cloudflare · Site-to-Site / Client / FortiGate VPN · NetBird |
+| Virtualization | VMware ESXi · vSphere |
+| VoIP | SIP · RTP · Twilio · WebRTC |
+| OS & Scripting | Linux · Unix (AIX, Solaris) · Windows Server · Bash · Python · PowerShell |
 
 ### 🏅 Certifications
 AWS Solutions Architect Professional · AWS DevOps Engineer Professional · AWS Security Specialty · AWS Solutions Architect Associate · AWS CloudOps Engineer Associate · Azure DevOps Engineer Expert (AZ-400) · Azure Solutions Architect Expert (AZ-305) · Azure Administrator (AZ-104) · Azure Fundamentals (AZ-900)
 
 ### 💼 Experience
-- **VST** · DevOps Engineer · Oct 2025 – Present · Dubai, UAE (Remote)
-- **Contour Software** · DevOps Engineer · Jan 2024 – Oct 2025 · Pakistan (On-site)
-- **Think Solutionz** · Associate DevOps Engineer · Mar 2021 – Dec 2023 · Pakistan (Remote)
+- **VST** · DevOps Engineer · Oct 2025 – Present · Pakistan
+- **Contour Software** · DevOps Engineer · Jan 2024 – Oct 2025 · Pakistan
+- **Think Solutionz** · Associate DevOps Engineer · Mar 2021 – Dec 2023 · Pakistan
 
 ### 📫 Connect
-[LinkedIn](https://www.linkedin.com/in/afshaar-ahmed)
+[LinkedIn](https://www.linkedin.com/in/afshaar-ahmed) · [GitHub](https://github.com/afshaarahmed)
