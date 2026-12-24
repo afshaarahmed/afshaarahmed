@@ -7,9 +7,10 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 ---
 
 ### 📈 GitHub activity
-**1,200+ contributions in the last year**, most of them in private client and company repositories.
+<!--stats:start-->**1,364 contributions in the last year**, 1,334 of them in private client and company repositories.<!--stats:end-->
 
 <p>
+  <img src="./stats.svg" alt="Contributions in the last year" height="165" />
   <img src="https://streak-stats.demolab.com?user=afshaarahmed&theme=tokyonight&hide_border=true" alt="GitHub streak" height="165" />
 </p>
 
