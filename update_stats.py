@@ -13,16 +13,54 @@ QUERY = """query($l:String!){ user(login:$l){ contributionsCollection {
   totalCommitContributions totalPullRequestContributions } } }"""
 SURFACE, INK, MUTED = "#1a1b27", "#e6e9f5", "#9aa3c7"
 BLUE, ORANGE, AQUA = "#338ced", "#e76624", "#00a888"   # validated together on SURFACE
+PR_QUERY = """query($q:String!){ search(query:$q, type:ISSUE, first:50){ nodes{ ... on PullRequest {
+  title url number state mergedAt createdAt
+  repository{ nameWithOwner stargazerCount primaryLanguage{name} } } } } }"""
 
 
-def fetch():
-    body = json.dumps({"query": QUERY, "variables": {"l": LOGIN}}).encode()
+def graphql(query, variables):
+    body = json.dumps({"query": query, "variables": variables}).encode()
     req = urllib.request.Request("https://api.github.com/graphql", body, {
         "Authorization": "bearer " + os.environ["GH_TOKEN"], "User-Agent": "profile-stats"})
     data = json.load(urllib.request.urlopen(req, timeout=30))
-    if data.get("errors") or not (data.get("data") or {}).get("user"):
+    if data.get("errors") or not data.get("data"):
         raise SystemExit("GitHub answered without data: %s" % data.get("errors"))
-    return data["data"]["user"]["contributionsCollection"]
+    return data["data"]
+
+
+def fetch():
+    user = graphql(QUERY, {"l": LOGIN}).get("user")
+    if not user:
+        raise SystemExit("GitHub answered without user data")
+    return user["contributionsCollection"]
+
+
+def pull_requests():
+    """Pull requests to other people's public repositories, newest first."""
+    q = "is:pr author:%s -user:%s is:public sort:created-desc" % (LOGIN, LOGIN)
+    nodes = graphql(PR_QUERY, {"q": q})["search"]["nodes"]
+    return [n for n in nodes if n and n.get("url")]
+
+
+def oss_section(prs):
+    merged = [p for p in prs if p["mergedAt"]]
+    open_ = [p for p in prs if p["state"] == "OPEN"]
+    if not merged and not open_:
+        return None
+    repos = {p["repository"]["nameWithOwner"] for p in merged}
+    out = ["**%d merged pull requests** to %d open-source projects, %d more in review."
+           % (len(merged), len(repos), len(open_)), "",
+           "| Project | Pull request | Status |", "|---|---|---|"]
+    rows = sorted(merged, key=lambda p: p["mergedAt"], reverse=True) + open_
+    for p in rows:
+        repo = p["repository"]
+        stars = repo["stargazerCount"]
+        stars = "%.1fk" % (stars / 1000) if stars >= 1000 else str(stars)
+        status = "✅ Merged %s" % p["mergedAt"][:10] if p["mergedAt"] else "🔄 In review"
+        title = p["title"].replace("|", "\\|")
+        out.append("| [%s](https://github.com/%s) ⭐ %s | [%s](%s) | %s |"
+                   % (repo["nameWithOwner"], repo["nameWithOwner"], stars, title, p["url"], status))
+    return "\n".join(out)
 
 
 def parts(c):
@@ -84,6 +122,12 @@ def main():
     new, n = re.subn(r"(<!--stats:start-->).*?(<!--stats:end-->)", lambda m: m.group(1) + line + m.group(2), text, flags=re.S)
     if n != 1:
         raise SystemExit("stats markers not found in README.md")
+    section = oss_section(pull_requests())
+    if section:
+        new, n = re.subn(r"(<!--oss:start-->).*?(<!--oss:end-->)",
+                         lambda m: m.group(1) + "\n" + section + "\n" + m.group(2), new, flags=re.S)
+        if n != 1:
+            raise SystemExit("oss markers not found in README.md")
     open(path, "w", encoding="utf-8", newline="\n").write(new)
     open(os.path.join(HERE, "stats.svg"), "w", encoding="utf-8", newline="\n").write(svg(total, rows))
     print(line)

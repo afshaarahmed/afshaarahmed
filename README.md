@@ -16,6 +16,27 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 
 ---
 
+### 🌍 Open-source contributions
+<!--oss:start-->
+**10 merged pull requests** to 6 open-source projects, 1 more in review.
+
+| Project | Pull request | Status |
+|---|---|---|
+| [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) ⭐ 436 | [aws_route_specified_multiple_targets: don't count unknown targets](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1258) | ✅ Merged 2026-12-28 |
+| [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) ⭐ 436 | [aws_resource_missing_tags: skip resources whose provider default tags are unknown](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1249) | ✅ Merged 2026-12-26 |
+| [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) ⭐ 1.3k | [test: cover "-" in collections of StdioPath](https://github.com/BrianPugh/cyclopts/pull/1111) | ✅ Merged 2026-12-24 |
+| [PyCQA/docformatter](https://github.com/PyCQA/docformatter) ⭐ 601 | [fix: split a summary that runs over several lines on the first run](https://github.com/PyCQA/docformatter/pull/441) | ✅ Merged 2026-12-11 |
+| [poetry-in-the-code/pip-licenses](https://github.com/poetry-in-the-code/pip-licenses) ⭐ 381 | [Keep the order of multiple licenses stable in the License column](https://github.com/poetry-in-the-code/pip-licenses/pull/464) | ✅ Merged 2026-12-03 |
+| [open-cli-tools/concurrently](https://github.com/open-cli-tools/concurrently) ⭐ 7.9k | [fix: use values as is in prefix templates](https://github.com/open-cli-tools/concurrently/pull/676) | ✅ Merged 2026-12-03 |
+| [open-cli-tools/concurrently](https://github.com/open-cli-tools/concurrently) ⭐ 7.9k | [fix: keep grouped output in order when a command restarts](https://github.com/open-cli-tools/concurrently/pull/682) | ✅ Merged 2026-11-30 |
+| [open-cli-tools/concurrently](https://github.com/open-cli-tools/concurrently) ⭐ 7.9k | [fix: don't run a Deno task twice when a script has the same name](https://github.com/open-cli-tools/concurrently/pull/677) | ✅ Merged 2026-11-29 |
+| [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) ⭐ 18.1k | [fix(core): keep defaults when an option group key is undefined](https://github.com/darkroomengineering/lenis/pull/573) | ✅ Merged 2026-11-25 |
+| [open-cli-tools/concurrently](https://github.com/open-cli-tools/concurrently) ⭐ 7.9k | [fix: decode multi-byte characters split across output chunks](https://github.com/open-cli-tools/concurrently/pull/648) | ✅ Merged 2026-11-18 |
+| [cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) ⭐ 6.1k | [core - value filter - handle a missing value with the cidr, cidr_size and version types](https://github.com/cloud-custodian/cloud-custodian/pull/11413) | 🔄 In review |
+<!--oss:end-->
+
+---
+
 ### 🤖 AI & LLM engineering
 - **AI SaaS platform with six AI agents** (support, sales, purchasing, finance, operations, HR): AWS infrastructure on **41 ECS Fargate services** behind one ALB, with Redis, EFS, RDS and Aurora PostgreSQL
 - **AI assistant on AWS:** live **Deepgram** speech-to-text and LLM answers streamed from **Amazon Bedrock**, fully serverless (Lambda, DynamoDB, Cognito, CloudFront)
