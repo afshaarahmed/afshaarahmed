@@ -7,7 +7,7 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 ---
 
 ### 📈 GitHub activity
-<!--stats:start-->**1,471 contributions in the last year**, 1,432 of them in private client and company repositories.<!--stats:end-->
+<!--stats:start-->**1,475 contributions in the last year**, 1,435 of them in private client and company repositories.<!--stats:end-->
 
 <p>
   <img src="./stats.svg" alt="Contributions in the last year" height="165" />
@@ -18,10 +18,11 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 
 ### 🌍 Open-source contributions
 <!--oss:start-->
-**10 merged pull requests** to 6 open-source projects, 2 more in review.
+**11 merged pull requests** to 7 open-source projects, 1 more in review.
 
 | Project | Pull request | Status |
 |---|---|---|
+| [terraform-linters/tflint-ruleset-azurerm](https://github.com/terraform-linters/tflint-ruleset-azurerm) ⭐ 144 | [azurerm_app_service_app_insights_hidden_link: detect connection strings from references](https://github.com/terraform-linters/tflint-ruleset-azurerm/pull/554) | ✅ Merged 2026-12-30 |
 | [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) ⭐ 436 | [aws_route_specified_multiple_targets: don't count unknown targets](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1258) | ✅ Merged 2026-12-28 |
 | [terraform-linters/tflint-ruleset-aws](https://github.com/terraform-linters/tflint-ruleset-aws) ⭐ 436 | [aws_resource_missing_tags: skip resources whose provider default tags are unknown](https://github.com/terraform-linters/tflint-ruleset-aws/pull/1249) | ✅ Merged 2026-12-26 |
 | [BrianPugh/cyclopts](https://github.com/BrianPugh/cyclopts) ⭐ 1.3k | [test: cover "-" in collections of StdioPath](https://github.com/BrianPugh/cyclopts/pull/1111) | ✅ Merged 2026-12-24 |
@@ -32,7 +33,6 @@ I build and run production platforms on **AWS** and **Azure** for healthcare, fi
 | [open-cli-tools/concurrently](https://github.com/open-cli-tools/concurrently) ⭐ 7.9k | [fix: don't run a Deno task twice when a script has the same name](https://github.com/open-cli-tools/concurrently/pull/677) | ✅ Merged 2026-11-29 |
 | [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) ⭐ 18.1k | [fix(core): keep defaults when an option group key is undefined](https://github.com/darkroomengineering/lenis/pull/573) | ✅ Merged 2026-11-25 |
 | [open-cli-tools/concurrently](https://github.com/open-cli-tools/concurrently) ⭐ 7.9k | [fix: decode multi-byte characters split across output chunks](https://github.com/open-cli-tools/concurrently/pull/648) | ✅ Merged 2026-11-18 |
-| [terraform-linters/tflint-ruleset-azurerm](https://github.com/terraform-linters/tflint-ruleset-azurerm) ⭐ 144 | [azurerm_app_service_app_insights_hidden_link: detect connection strings from references](https://github.com/terraform-linters/tflint-ruleset-azurerm/pull/554) | 🔄 In review |
 | [cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) ⭐ 6.1k | [core - value filter - handle a missing value with the cidr, cidr_size and version types](https://github.com/cloud-custodian/cloud-custodian/pull/11413) | 🔄 In review |
 <!--oss:end-->
 

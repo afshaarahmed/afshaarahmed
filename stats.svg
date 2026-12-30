@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-label="Contributions in the last year: Private and company repos 1,432, Public repos 39">
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="165" viewBox="0 0 495 165" role="img" aria-label="Contributions in the last year: Private and company repos 1,435, Public repos 40">
 <rect width="495" height="165" rx="6" fill="#1a1b27"/>
 <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
-<circle cx="92" cy="84" r="50" fill="none" stroke="#338ced" stroke-width="18" stroke-dasharray="303.83 10.33" stroke-dashoffset="-0.00" transform="rotate(-90 92 84)"/>
-<circle cx="92" cy="84" r="50" fill="none" stroke="#00a888" stroke-width="18" stroke-dasharray="6.33 307.83" stroke-dashoffset="-305.83" transform="rotate(-90 92 84)"/>
-<text x="92" y="87" text-anchor="middle" font-size="22" font-weight="600" fill="#e6e9f5">1,471</text>
+<circle cx="92" cy="84" r="50" fill="none" stroke="#338ced" stroke-width="18" stroke-dasharray="303.64 10.52" stroke-dashoffset="-0.00" transform="rotate(-90 92 84)"/>
+<circle cx="92" cy="84" r="50" fill="none" stroke="#00a888" stroke-width="18" stroke-dasharray="6.52 307.64" stroke-dashoffset="-305.64" transform="rotate(-90 92 84)"/>
+<text x="92" y="87" text-anchor="middle" font-size="22" font-weight="600" fill="#e6e9f5">1,475</text>
 <text x="92" y="102" text-anchor="middle" font-size="10" fill="#9aa3c7">last year</text>
 <text x="190" y="38" font-size="14" font-weight="600" fill="#e6e9f5">Contributions, last 12 months</text>
 <rect x="190" y="59" width="10" height="10" rx="2" fill="#338ced"/>
 <text x="208" y="68" font-size="13" fill="#e6e9f5">Private and company repos</text>
-<text x="470" y="68" font-size="13" text-anchor="end" fill="#e6e9f5">1,432<tspan fill="#9aa3c7">  97%</tspan></text>
+<text x="470" y="68" font-size="13" text-anchor="end" fill="#e6e9f5">1,435<tspan fill="#9aa3c7">  97%</tspan></text>
 <rect x="190" y="85" width="10" height="10" rx="2" fill="#00a888"/>
 <text x="208" y="94" font-size="13" fill="#e6e9f5">Public repos</text>
-<text x="470" y="94" font-size="13" text-anchor="end" fill="#e6e9f5">39<tspan fill="#9aa3c7">  3%</tspan></text>
+<text x="470" y="94" font-size="13" text-anchor="end" fill="#e6e9f5">40<tspan fill="#9aa3c7">  3%</tspan></text>
 </g></svg>
